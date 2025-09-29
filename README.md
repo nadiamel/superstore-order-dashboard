@@ -5,19 +5,20 @@ This repository features my Tableau Public dashboard focusing on Superstore orde
 ---
 
 ### 📊 Dashboard Overview
-This dashboard provides the detail of orders, customers, and shipping.  
+This dashboard provides the details of customer analysis, product analysis and summary of superstore dataset.  
 It includes:
-- **Order counts & KPIs**
-- **Shipping times**
 - **Top customers**
 - **Order distribution by region**
+- **Percentage of customers by segment**
+- **Customer purchasing summary**
+- **Top subcategories**
 
 🔎 **Purpose:** To support operational monitoring and decision-making at the transaction/order level.
 
 ---
 
 ### 🖼️ Preview
-![Superstore Order Dashboard](images/superstore-order.png)
+![Superstore Order Dashboard](<Customer Analysis Dashboard.png>)
 
 ---
 
